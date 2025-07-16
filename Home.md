@@ -1,4 +1,4 @@
 Welcome to the lit-comp wiki!
 
 Bodgea - Moby Dick
-Beatsheet
+[Beatsheet](https://github.com/edsponsler/lit-comp/wiki/Moby-Dick-Beatsheet)
