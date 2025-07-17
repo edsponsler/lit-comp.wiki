@@ -5,6 +5,9 @@
 
 ## Brought to you by Bodega
 ### <u>Moby Dick</u> by Herman Melville
+* [The Literary Companion (partially disabled)](https://public-ui-lit-comp-915279427078.us-central1.run.app/literary_companion)
+
+### Generated Assets
 * [Beatsheet](https://github.com/edsponsler/lit-comp/wiki/Moby-Dick-Beatsheet)
 * [Scene List](https://github.com/edsponsler/lit-comp/wiki/Moby-Dick-Scene-List)
 
